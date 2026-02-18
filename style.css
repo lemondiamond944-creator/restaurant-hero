@@ -99,6 +99,31 @@ footer {
     text-align: center;
     padding: 40px;
 }
+.payment-image-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.payment-qr-img {
+    width: 100%;
+    max-width: 250px; /* จำกัดขนาดรูปไม่ให้ใหญ่เกินไป */
+    height: auto;
+    border: 5px solid white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.payment-qr-img:hover {
+    transform: scale(1.05); /* เวลาเอาเมาส์วางรูปจะขยายเล็กน้อย */
+}
+
+.image-caption {
+    margin-top: 10px;
+    font-weight: 600;
+    color: #1a2a6c;
+    font-size: 0.9rem;
+}
 @media (max-width: 850px) {
     .card-content-wrapper {
         flex-direction: column;
